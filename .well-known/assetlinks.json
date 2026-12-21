@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.brahmagyanrajyoga2077create.twa",
+        "sha256_cert_fingerprints": ["4C:E0:31:81:4B:DE:12:3C:B7:63:6C:AA:F9:2C:E5:DE:DC:FA:62:EC:03:21:2B:BA:9D:C7:FF:26:47:BB:1E:13"]
+      }
+    }]
